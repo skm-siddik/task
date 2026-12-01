@@ -1,4 +1,6 @@
 class Videogame:
-    pass
+    def __init__(self):
+        self.gamename="SubWay Surfers"
 v=Videogame()
 print(v)
+print(v.gamename)
